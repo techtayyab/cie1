@@ -1,6 +1,6 @@
 import sys
 
-if len(sys.argv) == 4:
+if len(sys.argv) == 5:
     name=sys.argv[1]
     marks1=int(sys.argv[2])
     marks2=int(sys.argv[3])
